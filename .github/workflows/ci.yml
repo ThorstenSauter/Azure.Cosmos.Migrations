@@ -43,7 +43,7 @@ jobs:
         with:
           dotnet-version: '10.0.x'
       - name: Build solution and run tests
-        uses: ThorstenSauter/dotnet-actions/build-and-test@v4.3.3
+        uses: ThorstenSauter/dotnet-actions/build-and-test@v4.4.0
 
   format:
     name: Check formatting
@@ -75,7 +75,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Pack without publishing
-        uses: ThorstenSauter/dotnet-actions/pack-and-publish@v4.3.3
+        uses: ThorstenSauter/dotnet-actions/pack-and-publish@v4.4.0
         with:
           # The solution packs both packages: the library and the tool.
           project-path: 'Azure.Cosmos.Migrations.slnx'

@@ -40,7 +40,7 @@ jobs:
         with:
           dotnet-version: '10.0.x'
       - name: Build solution and run tests
-        uses: ThorstenSauter/dotnet-actions/build-and-test@v4.3.3
+        uses: ThorstenSauter/dotnet-actions/build-and-test@v4.4.0
 
   publish:
     name: Pack and publish to nuget.org
@@ -58,7 +58,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Pack and publish
-        uses: ThorstenSauter/dotnet-actions/pack-and-publish@v4.3.3
+        uses: ThorstenSauter/dotnet-actions/pack-and-publish@v4.4.0
         with:
           # The solution packs both packages, which always ship with the same version.
           project-path: 'Azure.Cosmos.Migrations.slnx'
